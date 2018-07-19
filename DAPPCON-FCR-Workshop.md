@@ -6,8 +6,8 @@
 1.  Copy and Paste File to Remix for later use. https://remix.ethereum.org/ (Do it now, bc of slow internet!)
   * Additionally, go to the remix `run` tab, click the `Registry` from the dropdown.
   * Paste in `address` and click `at address` to then connect the interface to our Workshop Registry on Rinkeby.
-1.  Open https://fcr-project.herokuapp.com/ for later use.
-1. Visit ----- to receive some of our FCR Token for later participation.
+4.  Open https://fcr-project.herokuapp.com/ for later use.
+5. Visit ----- to receive some of our FCR Token for later participation.
 
 
 ## 2) LISTEN TO FUTARCHY IMPLEMENTATION INTRODUCTION
