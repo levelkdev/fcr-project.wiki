@@ -19,3 +19,10 @@
 1. Visit https://fcr-project.herokuapp.com/ (you may have previously opened from step 1.4)
 1. Buy either `Outcome Tokens:` `Accepted-Long` or `Accepted-Short` and `Denied-Long` or `Denied-Short` based on the TCR Challenge we discussed as a group.
 1. Once we have announced we have resolved the market, Sell your `Outcome Tokens` and see what how much `FCR Token` you've won (or lost)!
+
+## 4) INTERACT WITH THE TCR VIA REMIX
+1. Complete steps 1.4
+2. Send an application to the Registry, fill out Apply with 3 args: 
+    * create hex with listing string in browser Javascript console: `web3.fromAscii("my listing")` (change string to listing name)
+    * amount you want to deposit. At least `10 * 10 **18` (10000000000000000000)
+    * string (probably the same as your `fromAscii` string
