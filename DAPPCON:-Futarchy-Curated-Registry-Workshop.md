@@ -1,3 +1,5 @@
+** FCR == Futarchy Curated Registry
+
 ## FIRST STEPS
 * Welcome!
 * Make sure MetaMask is on the Rinkeby Network.
@@ -5,3 +7,4 @@
   * Additionally, go to the remix `run` tab, click the `Registry` from the dropdown.
   * Paste in `address` and click `at address` to then connect interface to our Workshop Registry on Rinkeby.
 * Open https://fcr-project.herokuapp.com/ for later use.
+* Visit ----- to receive some of our FCR Token.
