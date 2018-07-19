@@ -1,4 +1,5 @@
 ## FIRST STEPS
+* Welcome!
 * Make sure MetaMask is on the Rinkeby Network.
 * Copy and Paste File to Remix for later use. https://remix.ethereum.org/ (Do it now, bc of slow internet)
   * Additionally, go to the remix `run` tab, click the `Registry` from the dropdown.
