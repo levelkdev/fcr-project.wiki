@@ -1,4 +1,4 @@
-** FCR == Futarchy Curated Registry
+** FCR == Futarchy Curated Registry **
 
 ## FIRST STEPS
 * Welcome!
