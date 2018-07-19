@@ -1,4 +1,5 @@
 ** FCR == Futarchy Curated Registry **
+
 ** Please raise your hand if you're stuck on any of these steps. We'll come to you **
 
 ## 1) FIRST STEPS
