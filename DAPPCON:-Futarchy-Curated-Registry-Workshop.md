@@ -7,4 +7,4 @@
   * Additionally, go to the remix `run` tab, click the `Registry` from the dropdown.
   * Paste in `address` and click `at address` to then connect the interface to our Workshop Registry on Rinkeby.
 * Open https://fcr-project.herokuapp.com/ for later use.
-* Visit ----- to receive some of our FCR Token.
+* Visit ----- to receive some of our FCR Token for later participation.
