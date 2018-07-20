@@ -2,6 +2,8 @@
 
 ** Please raise your hand if you're stuck on any of these steps. We'll come to you **
 
+https://ethresear.ch/t/possible-futarchy-setups/1820
+
 ## 1) FIRST STEPS
 1. Welcome!
 1. Make sure MetaMask is on the Rinkeby Network.
