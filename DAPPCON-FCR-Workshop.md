@@ -6,7 +6,7 @@
 1. Welcome!
 1. Make sure MetaMask is on the Rinkeby Network.
 1. Make sure you have Rinkeby Eth. Faucet: https://faucet.rinkeby.io/
-1.  Copy and Paste File to Remix for later use. https://remix.ethereum.org/ (Do it now, bc of slow internet!)
+1.  Copy and Paste File (https://gist.github.com/emaG3m/7abeb3a24bdcd00b9af2e0640afcdc39) to Remix (https://remix.ethereum.org/) for later use. Do it now, bc of slow internet!
      * Additionally, go to the remix `run` tab, click the `Registry` from the dropdown.
      * Paste in `address` and click `at address` to then connect the interface to our Workshop Registry on Rinkeby.
 4.  Open https://fcr-project.herokuapp.com/ for later use.
