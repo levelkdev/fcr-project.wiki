@@ -10,8 +10,8 @@
 1. Prepare Remix (best to do up front bc of slow internet)
      * Copy and Paste File (https://gist.github.com/emaG3m/7abeb3a24bdcd00b9af2e0640afcdc39) to Remix (https://remix.ethereum.org/) for later use.
      * Additionally, go to the remix `run` tab, click the `Registry` from the dropdown.
-     * Paste `address` into "Load Contract from Address" and click `at address` to then connect the interface to our Workshop Registry on Rinkeby.
-     * Also, click `EIP20Interface` in drop down and enter `0x4c9b4a10195e88ed83630cb2599ccc3daf064cfb` into "Load Contract from Address" and click `At Address`. Best to approve all your `FCR Tokens` to the `Registry` contract so you can interact with ease later.
+     * Paste `0xf32357eb3a62d7d0decff0bf2fadcbe0b026832a` into "Load Contract from Address" and click `at address` to then connect the interface to our Workshop Registry on Rinkeby.
+     * Also, click `EIP20Interface` in drop down and enter `0x1342cda88deedb4960b1aed0dba32c40a65af031` into "Load Contract from Address" and click `At Address`. Best to approve all your `FCR Tokens` to the `Registry` contract so you can interact with ease later.
 4.  Open https://fcr-project.herokuapp.com/ for later use.
 
 
