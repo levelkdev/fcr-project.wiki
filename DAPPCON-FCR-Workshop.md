@@ -6,7 +6,7 @@
 1. Welcome!
 1. Make sure MetaMask is on the Rinkeby Network.
 1. Make sure you have Rinkeby Eth. Faucet: https://faucet.rinkeby.io/
-1. Make sure you have FCR Token. Visit out faucet! https://fcr-project.herokuapp.com/#/token-minting
+1. Make sure you have FCR Token. Visit our faucet! https://fcr-project.herokuapp.com/#/token-minting
 1. Prepare Remix (best to do up front bc of slow internet)
      * Copy and Paste File (https://gist.github.com/emaG3m/7abeb3a24bdcd00b9af2e0640afcdc39) to Remix (https://remix.ethereum.org/) for later use.
      * Additionally, go to the remix `run` tab, click the `Registry` from the dropdown.
