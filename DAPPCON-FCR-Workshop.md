@@ -30,3 +30,4 @@
     * create hex with listing string in browser Javascript console: `web3.fromAscii("my listing")` (change string to listing name)
     * amount you want to deposit. At least `10 * 10 **18` (10000000000000000000)
     * string (probably the same as your `fromAscii` string
+
