@@ -19,7 +19,7 @@
 * You can return to FIRST STEPS setup after. 
 
 ## 3) TRADE TOGETHER AS A GROUP ON RINKEBY!
-1. Make sure steps 1.1, 1.2, and 1.5 are completed
+1. Make sure steps 1.3 and 1.4 are completed
 1. Visit https://fcr-project.herokuapp.com/ (you may have previously opened from step 1.4)
 1. Buy either `Outcome Tokens:` `Accepted-Long` or `Accepted-Short` and `Denied-Long` or `Denied-Short` based on the TCR Challenge we discussed as a group.
 1. Once we have announced we have resolved the market, Sell your `Outcome Tokens` and see what how much `FCR Token` you've won (or lost)!
